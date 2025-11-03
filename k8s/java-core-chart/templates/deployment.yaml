@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: java-core
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: java-core
+  template:
+    metadata:
+      labels:
+        app: java-core
+    spec:
+      containers:
+        - name: java-core
+          image: smartcity/java-core:latest
+          ports:
+            - containerPort: 8080

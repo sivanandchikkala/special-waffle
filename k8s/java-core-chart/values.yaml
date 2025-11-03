@@ -1,0 +1,7 @@
+replicaCount: 1
+image:
+  repository: smartcity/java-core
+  tag: "latest"
+service:
+  type: ClusterIP
+  port: 8080

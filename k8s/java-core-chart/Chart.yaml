@@ -1,0 +1,5 @@
+apiVersion: v2
+name: java-core
+description: Java Core microservice
+version: 0.1.0
+appVersion: "0.0.1"
